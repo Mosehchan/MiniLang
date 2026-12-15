@@ -1,0 +1,22 @@
+int x = 10;
+int y = 5;
+float z = 2.5;
+
+int result = 0;
+
+result = x + y * 2;
+
+write(result);
+
+if (result > 15) {
+    write(100);
+} else {
+    write(0);
+}
+
+while (x > 0) {
+    x = x - 1;
+}
+
+write(x);
+write(z);
